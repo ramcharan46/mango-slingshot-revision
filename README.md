@@ -1,4 +1,4 @@
-# Plucking Mango — pro-c29correct
+# Plucking Mango — pro-c29correct — PRO-C29
 
 A browser physics sketch built with p5.js and Matter.js. A draggable stone is attached to a launcher constraint. When its body hits a mango, collision detection switches that mango from static to dynamic so it can fall.
 
