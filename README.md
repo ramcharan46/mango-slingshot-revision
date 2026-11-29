@@ -11,8 +11,8 @@ The JavaScript expects a `sprites/` folder containing `boy.png`, `tree.png`, `st
 With Git and Python 3 installed, serve the repository from its root.
 
 ```sh
-git clone https://github.com/ramcharan46/pro-c29correct.git
-cd pro-c29correct
+git clone https://github.com/ramcharan46/mango-slingshot-revision.git
+cd mango-slingshot-revision
 python -m http.server 8000
 ```
 
